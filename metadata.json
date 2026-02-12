@@ -1,0 +1,8 @@
+{
+  "name": "RUSH AI - High Performance Agent",
+  "description": "A cutting-edge, ultra-fast AI chat companion powered by Gemini, designed for high-velocity reasoning and seamless interaction.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
